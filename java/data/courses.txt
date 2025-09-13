@@ -1,0 +1,5 @@
+C002,Data Structures,DS with Java,2024-03-01,2024-04-01,30,600
+C003,Programming Language2,pl2 with Java,2024-03-01,2024-04-01,30,1000
+C004,programming language,pl2,2025/7/7,2025/8/8,30,700
+C010,IT,ITHTML,2025-10-10,2025-11-11,30,800.0
+C011,SA,sa with uml diagrams,2025-5-5,2025-7-7,60,1500.0
